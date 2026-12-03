@@ -3,7 +3,7 @@
 [![Pulls](https://img.shields.io/docker/pulls/nikolaik/python-nodejs.svg?style=flat-square)](https://hub.docker.com/r/nikolaik/python-nodejs/)
 [![CircleCI](https://img.shields.io/circleci/project/github/nikolaik/docker-python-nodejs.svg?style=flat-square)](https://circleci.com/gh/nikolaik/docker-python-nodejs)
 
-Last updated by bot: 2026-12-02
+Last updated by bot: 2026-12-03
 
 The `latest` tag is currently:
 
@@ -31,7 +31,7 @@ Tag | Python version | Node.js version | Distro
 `python3.15-nodejs24` | 3.15.2 | 24.23.0 | trixie
 `python3.15-nodejs24-bookworm` | 3.15.2 | 24.23.0 | bookworm
 `python3.15-nodejs24-slim` | 3.15.2 | 24.23.0 | slim
-`python3.15-nodejs24-alpine` | 3.15.2 | 24.22.3 | alpine
+`python3.15-nodejs24-alpine` | 3.15.2 | 24.23.0 | alpine
 `python3.15-nodejs22` | 3.15.2 | 22.23.5 | trixie
 `python3.15-nodejs22-bookworm` | 3.15.2 | 22.23.5 | bookworm
 `python3.15-nodejs22-slim` | 3.15.2 | 22.23.5 | slim
@@ -43,7 +43,7 @@ Tag | Python version | Node.js version | Distro
 `python3.14-nodejs24` | 3.14.10 | 24.23.0 | trixie
 `python3.14-nodejs24-bookworm` | 3.14.10 | 24.23.0 | bookworm
 `python3.14-nodejs24-slim` | 3.14.10 | 24.23.0 | slim
-`python3.14-nodejs24-alpine` | 3.14.10 | 24.22.3 | alpine
+`python3.14-nodejs24-alpine` | 3.14.10 | 24.23.0 | alpine
 `python3.14-nodejs22` | 3.14.10 | 22.23.5 | trixie
 `python3.14-nodejs22-bookworm` | 3.14.10 | 22.23.5 | bookworm
 `python3.14-nodejs22-slim` | 3.14.10 | 22.23.5 | slim
@@ -55,7 +55,7 @@ Tag | Python version | Node.js version | Distro
 `python3.13-nodejs24` | 3.13.18 | 24.23.0 | trixie
 `python3.13-nodejs24-bookworm` | 3.13.18 | 24.23.0 | bookworm
 `python3.13-nodejs24-slim` | 3.13.18 | 24.23.0 | slim
-`python3.13-nodejs24-alpine` | 3.13.18 | 24.22.3 | alpine
+`python3.13-nodejs24-alpine` | 3.13.18 | 24.23.0 | alpine
 `python3.13-nodejs22` | 3.13.18 | 22.23.5 | trixie
 `python3.13-nodejs22-bookworm` | 3.13.18 | 22.23.5 | bookworm
 `python3.13-nodejs22-slim` | 3.13.18 | 22.23.5 | slim
@@ -67,7 +67,7 @@ Tag | Python version | Node.js version | Distro
 `python3.12-nodejs24` | 3.12.16 | 24.23.0 | trixie
 `python3.12-nodejs24-bookworm` | 3.12.16 | 24.23.0 | bookworm
 `python3.12-nodejs24-slim` | 3.12.16 | 24.23.0 | slim
-`python3.12-nodejs24-alpine` | 3.12.16 | 24.22.3 | alpine
+`python3.12-nodejs24-alpine` | 3.12.16 | 24.23.0 | alpine
 `python3.12-nodejs22` | 3.12.16 | 22.23.5 | trixie
 `python3.12-nodejs22-bookworm` | 3.12.16 | 22.23.5 | bookworm
 `python3.12-nodejs22-slim` | 3.12.16 | 22.23.5 | slim
@@ -79,7 +79,7 @@ Tag | Python version | Node.js version | Distro
 `python3.11-nodejs24` | 3.11.18 | 24.23.0 | trixie
 `python3.11-nodejs24-bookworm` | 3.11.18 | 24.23.0 | bookworm
 `python3.11-nodejs24-slim` | 3.11.18 | 24.23.0 | slim
-`python3.11-nodejs24-alpine` | 3.11.18 | 24.22.3 | alpine
+`python3.11-nodejs24-alpine` | 3.11.18 | 24.23.0 | alpine
 `python3.11-nodejs22` | 3.11.18 | 22.23.5 | trixie
 `python3.11-nodejs22-bookworm` | 3.11.18 | 22.23.5 | bookworm
 `python3.11-nodejs22-slim` | 3.11.18 | 22.23.5 | slim
