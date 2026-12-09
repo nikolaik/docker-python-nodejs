@@ -3,8 +3,8 @@
     {
       "key": "python3.15-nodejs26",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-trixie",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-trixie",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "trixie",
@@ -12,13 +12,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:c3165c7e18763bb35e58dd7002b2ce7438d0a194f5efd40c3c1b2d91d0a2f394"
+      "digest": "sha256:e75500e367da73d25ff9ba685ad778439b00bbeda251672eb01e0f4abe61b695"
     },
     {
       "key": "python3.15-nodejs26-bookworm",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-bookworm",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-bookworm",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "bookworm",
@@ -26,13 +26,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:caff3d2f800d8cdeec7965d1badd3fcf9f085d61b1ea63d44fa6d969f8618281"
+      "digest": "sha256:3eb43f9f884c6c62f6179d87729ae43496d52009da05a32a19f4c743c0e3b88c"
     },
     {
       "key": "python3.15-nodejs26-slim",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-slim",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-slim",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "slim",
@@ -40,26 +40,26 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:bc752ce54284cbac97f7dade9911a516e2cfac59aaeb852a64f3adc38f2eb855"
+      "digest": "sha256:a103237daacf628ddb1de66a27557483581b8839fc6269145f4d34a1d7e7dbd2"
     },
     {
       "key": "python3.15-nodejs26-alpine",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-alpine",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-alpine",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:2e1d65bd6065d22f3fef2b290f693da44a6ada0e3c1c53d1b42249b7fea27513"
+      "digest": "sha256:66f11da1d6511ce914f45ba2f414445b939617695046735d6d4c5641f4697d5d"
     },
     {
       "key": "python3.15-nodejs24",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-trixie",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-trixie",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "trixie",
@@ -67,13 +67,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:3bdea47d9f08e240eb2f3a5f2c90664dc0b3ed1c24d52d565e62619cd6d2bc91"
+      "digest": "sha256:7c76032c16d1b5d178d5eb9d4fb37bb98442872a3c72ca94ac7ced7d03c97b50"
     },
     {
       "key": "python3.15-nodejs24-bookworm",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-bookworm",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-bookworm",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "bookworm",
@@ -81,13 +81,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:1f73f599e21029bf5958a6b1f292ed9cb9061d0b659e7fd607a0deab496ed8b6"
+      "digest": "sha256:2bc3dc00499e6191b2e516dbd4815a8ad61380d742e64fa8dc2f0e12d2f3c82a"
     },
     {
       "key": "python3.15-nodejs24-slim",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-slim",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-slim",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "slim",
@@ -95,26 +95,26 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:6a34296b9bec558567603af4ec2220a478d7fdcb0989cda1894bef54d3c88aa6"
+      "digest": "sha256:8a135f5b0c39249e3c69cb9676a0b7fb36e3acab7d9e9715f186688d845019d7"
     },
     {
       "key": "python3.15-nodejs24-alpine",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-alpine",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-alpine",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:98cc6851c688cd228021996c77a570d2a7af8ee510fd6f730b739603ccf54158"
+      "digest": "sha256:e9b895230ec483bc3eb8e02ac06a40acbd319a5912e033e305345718c9e67be0"
     },
     {
       "key": "python3.15-nodejs22",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-trixie",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-trixie",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "trixie",
@@ -122,13 +122,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:bd1dec5fcef19879b1dd2212f78a6266f10e611f078607611c7eb0c62ec30e0b"
+      "digest": "sha256:06dcc3b3f012dff3229fa0e4cec994fd7b980970a0f2f793045f3109d37e5c5d"
     },
     {
       "key": "python3.15-nodejs22-bookworm",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-bookworm",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-bookworm",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "bookworm",
@@ -136,13 +136,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:c939ab777b4a6485f4b89c058419c9fdb5a154eb76e6e28cd8b866762be47893"
+      "digest": "sha256:8c2a1a98b7462191db2857d6c3bbb68dfedf92d35371f7388807f5abc06af25a"
     },
     {
       "key": "python3.15-nodejs22-slim",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-slim",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-slim",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "slim",
@@ -150,26 +150,26 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:c5f35bb30deb11d73f633ba31c62f9f52013278d1e0ca1947a74127a3ea1ce31"
+      "digest": "sha256:f57a1808355a304c4d518ae9847a37c2b1f96c9c822ab6df3535907596772655"
     },
     {
       "key": "python3.15-nodejs22-alpine",
       "python": "3.15",
-      "python_canonical": "3.15.2",
-      "python_image": "3.15.2-alpine",
+      "python_canonical": "3.15.3",
+      "python_image": "3.15.3-alpine",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:84c56587df38c0f51c2a9818c3952a0f045d1e8f7bd9f5e10dd5e07c1bee1f11"
+      "digest": "sha256:e0e3d94b4c3aad75a75e11bbaf11e4dd4bb802a471a710ebd18f8318afaeeb28"
     },
     {
       "key": "python3.14-nodejs26",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-trixie",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-trixie",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "trixie",
@@ -177,13 +177,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:7182add0a7cbed729c847f5a9a3b2152813ea338db6ecf438fd92c20d8f49025"
+      "digest": "sha256:6ef2a02c8f8777e6a6488ded0d2338b9fc6b43c99f9a8e9a3c1aecdc5aa81c24"
     },
     {
       "key": "python3.14-nodejs26-bookworm",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-bookworm",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-bookworm",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "bookworm",
@@ -191,13 +191,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:67005eecd91f5126bd5a8d7116bb0b5dab2c06f305ad17c9527e066b41e38f48"
+      "digest": "sha256:c23dd55317f9f9c6ff8f21162f7909aa681b7ccb328ceea54a81a7e6b5d7cf7a"
     },
     {
       "key": "python3.14-nodejs26-slim",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-slim",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-slim",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "slim",
@@ -205,26 +205,26 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:057ba4d22cd9de1f43a0183154bb1d597fd4f492ac089064b5b8ba2ba5b04223"
+      "digest": "sha256:ff5d2d92eb3fd7eafa487c4e27ff2e366f5ccba14582114d0c9c1a9abd36f11a"
     },
     {
       "key": "python3.14-nodejs26-alpine",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-alpine",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-alpine",
       "nodejs": "26",
       "nodejs_canonical": "26.14.0",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:8c45e0cb7a17f55370b2c7094ef769df57a2385d4718f0e7ff609a31db21f1d9"
+      "digest": "sha256:355295797adfc889de5905a72b9f523d0428b3d6586b55ed1741897c71cd6a6d"
     },
     {
       "key": "python3.14-nodejs24",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-trixie",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-trixie",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "trixie",
@@ -232,13 +232,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:24ea6039d1643e4dcee9d4a189048b090d17541ebaf0f0616d09be565c98f179"
+      "digest": "sha256:db59f9872296f2dbebca8e943ddc99d0f0aa4519147442c7fa0f8c9278171caa"
     },
     {
       "key": "python3.14-nodejs24-bookworm",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-bookworm",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-bookworm",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "bookworm",
@@ -246,13 +246,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:53414f1ac21ee30020982cc462b708939b8968e67acd369c3e859bd971a57166"
+      "digest": "sha256:3e1aeb0832bcd4017e00ba348d253c8fb9631d6943af19fe79157dcd3417fe9a"
     },
     {
       "key": "python3.14-nodejs24-slim",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-slim",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-slim",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "slim",
@@ -260,26 +260,26 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:3fd3c58299d645cf30aaa00c516201d4011b8d8a14e2a8eb9f8e753640a0e9ad"
+      "digest": "sha256:dfc4194f298d88e26445b8af110a4952ed40c5a95f03181b993e54e88c83509d"
     },
     {
       "key": "python3.14-nodejs24-alpine",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-alpine",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-alpine",
       "nodejs": "24",
       "nodejs_canonical": "24.23.0",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:2997e47eb913bed64455fc64d9638914ee11f9f885de4fd374cc35d299757c9d"
+      "digest": "sha256:f19e23ab0d7634f786931c6d7e9850220788ab97d83c1b5392a0efcc1962cdc2"
     },
     {
       "key": "python3.14-nodejs22",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-trixie",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-trixie",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "trixie",
@@ -287,13 +287,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:0c81a496d333839fa7de98443c83854b36a51cb72d8202d19a2453dd2891388c"
+      "digest": "sha256:a73ae6236e501ce1b027278496ba046cd13136417d5b2d87956df6619ed81efa"
     },
     {
       "key": "python3.14-nodejs22-bookworm",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-bookworm",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-bookworm",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "bookworm",
@@ -301,13 +301,13 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:42549f4780e2d1e3043e8c3bc73285dd35872b22ec78be17007b32bd3c5ea658"
+      "digest": "sha256:1ddc7266269fa0d476f5eccea1147d47b134a439b3302ac4400970643be633ba"
     },
     {
       "key": "python3.14-nodejs22-slim",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-slim",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-slim",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "slim",
@@ -315,20 +315,20 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "digest": "sha256:db0b33394ff3629132f6c15ae5607a221dcb865b0d34c7a344528f100ef852d1"
+      "digest": "sha256:086304a13a089db46fc81f0b8c74a94566aab77709f0d86e228222f3c9ae3d2a"
     },
     {
       "key": "python3.14-nodejs22-alpine",
       "python": "3.14",
-      "python_canonical": "3.14.10",
-      "python_image": "3.14.10-alpine",
+      "python_canonical": "3.14.11",
+      "python_image": "3.14.11-alpine",
       "nodejs": "22",
       "nodejs_canonical": "22.23.5",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:8cea71e24f10640a29983ba3cb68abe49102104713f2280ee66cf1cdc3fbe083"
+      "digest": "sha256:4970176e6b193f8b661ecca4f1f156d70e366ae6bacc0dcb1698ca73c56b3e99"
     },
     {
       "key": "python3.13-nodejs26",
