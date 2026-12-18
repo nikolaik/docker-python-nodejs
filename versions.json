@@ -48,12 +48,12 @@
       "python_canonical": "3.15.3",
       "python_image": "3.15.3-alpine",
       "nodejs": "26",
-      "nodejs_canonical": "26.15.0",
+      "nodejs_canonical": "26.15.1",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:9d92736d60b58a0216bd18b9b86a6eb64b9c9d8fe125d467405a1f7456fa55b4"
+      "digest": "sha256:3ef8b52c435baeb80c1b08f82881615906fb9688f83caf01dc722f25010e0228"
     },
     {
       "key": "python3.15-nodejs24",
@@ -213,12 +213,12 @@
       "python_canonical": "3.14.11",
       "python_image": "3.14.11-alpine",
       "nodejs": "26",
-      "nodejs_canonical": "26.15.0",
+      "nodejs_canonical": "26.15.1",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:45e9ce26b02b22a1811e04d1920ab45ce4feeb642db88e2c526fcf092c4a5842"
+      "digest": "sha256:a9961b738a872830ac6baf925e63f8bebd1d84c60fd9a42f5567edc1bf48fdb7"
     },
     {
       "key": "python3.14-nodejs24",
@@ -378,12 +378,12 @@
       "python_canonical": "3.13.18",
       "python_image": "3.13.18-alpine",
       "nodejs": "26",
-      "nodejs_canonical": "26.15.0",
+      "nodejs_canonical": "26.15.1",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:be285dff4c6f4eea045a6a580d9d07b03103cc0c5efa4a573bd4e5a07f4d3c9b"
+      "digest": "sha256:0c0f032b2faeb6464c2bf1614a5072cf32c4101c66b994ba0ffac0e7149e3c6c"
     },
     {
       "key": "python3.13-nodejs24",
@@ -543,12 +543,12 @@
       "python_canonical": "3.12.16",
       "python_image": "3.12.16-alpine",
       "nodejs": "26",
-      "nodejs_canonical": "26.15.0",
+      "nodejs_canonical": "26.15.1",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:a5da510a6571637ef19523a25f434e43b91e21575869d9a7ecd062cc44fb5da1"
+      "digest": "sha256:c8137ded52ebff61dd0708d89d15257dd3c26e48e34441fc1645a40f1704c6ce"
     },
     {
       "key": "python3.12-nodejs24",
@@ -708,12 +708,12 @@
       "python_canonical": "3.11.18",
       "python_image": "3.11.18-alpine",
       "nodejs": "26",
-      "nodejs_canonical": "26.15.0",
+      "nodejs_canonical": "26.15.1",
       "distro": "alpine",
       "platforms": [
         "linux/amd64"
       ],
-      "digest": "sha256:495da0837abc609ab6b61cfbd14e537dd7c854ba94638d96f02ab33f121b94b3"
+      "digest": "sha256:060da777b6d158b728311331f7ca2f89392298df6a7258721c230f3666332551"
     },
     {
       "key": "python3.11-nodejs24",
